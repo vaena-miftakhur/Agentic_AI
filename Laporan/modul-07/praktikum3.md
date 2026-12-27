@@ -48,4 +48,7 @@
 
 ## 5. Commit Git
 
-* **Status:** *Pending* (ditunda sampai finalisasi repositori setelah pengumpulan).
+## Status Git
+* **Repositori:** `https://github.com/vaena-miftakhur/Agentic_AI` (branch `main`, *upstream*: `kucingcoder/Agentic-AI`)
+* **Status:** Sudah di-*commit* dan di-*push* ke `origin/main` (tergabung dalam *commit* bersih hasil *squash* riwayat lokal beserta `README.md` dan berkas laporan Modul 05–07).
+
