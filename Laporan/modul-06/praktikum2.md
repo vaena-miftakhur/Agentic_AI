@@ -55,12 +55,6 @@
 3. **Risiko `nim` dari LLM pada `list_my_loans` & perbaikan:** LLM bisa salah menebak atau memanipulasi parameter `nim` (misalnya lintas pengguna). Perbaikannya: ambil identitas terautentikasi dari `state["nim"]` di sisi server/dispatch, bukan mengandalkan argumen bebas dari model.
 
 ## 7. Commit Git
-
-* **Status:** *Pending commit* (ditunda sesuai rencana; jangan lupa kembalikan kata `"jatuh tempo"` di `app/agent/graph.py` sebelum commit).
-
-```bash
-git add -A
-git commit -m "Modul 06: list_my_loans, prompt, get_room_detail, dan laporan"
-```
-
-![Git Commit Modul 06](gambar/git-commit-modul-06.png)
+## Status Git
+* **Repositori:** `https://github.com/vaena-miftakhur/Agentic_AI` (branch `main`, *upstream*: `kucingcoder/Agentic-AI`)
+* **Status:** Sudah di-*commit* dan di-*push* ke `origin/main` (tergabung dalam *commit* bersih hasil *squash* riwayat lokal beserta `README.md` dan berkas laporan Modul 05–07).
